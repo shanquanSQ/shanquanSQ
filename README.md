@@ -24,11 +24,16 @@ Dev Portfolio</a>
 
 <img align="left" alt="TailwindCss" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg"/>
 
-<img align="left" alt="Framer Motion" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/framermotion/framermotion-original.svg"/>
+<img align="left" alt="GSAP" width="30px" style="padding-right:10px;" src="https://cdn.simpleicons.org/gsap"/>
 
 <img align="left" alt="Javascript" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"/>
 
 <img align="left" alt="Python" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/langchain/white">
+  <img align="left" alt="LangChain" width="30px" style="padding-right:10px;" src="https://cdn.simpleicons.org/langchain"/>
+</picture>
 
 <img align="left" alt="ExpressJS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg"/>
 
@@ -44,13 +49,17 @@ Dev Portfolio</a>
 
 <br/><br/>
 
+`AI`
+<br/>
+LangChain, AI Evals (Phoenix, Braintrust)
+
 `Languages`
 <br/>
 Javascript, Python
 
 `Frontend`
 <br/>
-React, NextJS, React Native, Flutter, TailwindCSS, Framer Motion
+React, NextJS, React Native, Flutter, TailwindCSS, GSAP
 
 `Backend`
 <br/>
