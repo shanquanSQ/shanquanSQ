@@ -30,10 +30,7 @@ Dev Portfolio</a>
 
 <img align="left" alt="Python" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/langchain/white">
-  <img align="left" alt="LangChain" width="30px" style="padding-right:10px;" src="https://cdn.simpleicons.org/langchain/1C3C3C"/>
-</picture>
+<img align="left" alt="LangChain" width="30px" style="padding-right:10px;" src="./assets/langchain.svg"/>
 
 <img align="left" alt="ExpressJS" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg"/>
 
