@@ -48,7 +48,7 @@ Dev Portfolio</a>
 
 `AI`
 <br/>
-LangChain, AI Evals (Phoenix, Braintrust)
+AI Engineering, AI Orchestration, AI Evals, LangChain
 
 `Languages`
 <br/>
