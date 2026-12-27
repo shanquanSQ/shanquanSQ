@@ -48,7 +48,7 @@ Dev Portfolio</a>
 
 `AI`
 <br/>
-AI Engineering, AI Orchestration, AI Evals, LangChain
+Agent Orchestration, AI Evals
 
 `Languages`
 <br/>
